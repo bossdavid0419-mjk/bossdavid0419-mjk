@@ -1,0 +1,24 @@
+# 프로필 통계 카드를 GitHub이 직접 만들어 저장소에 저장하는 작업
+# 외부 통계 서버가 멈춰도 README 이미지가 깨지지 않게 하려고 씀
+name: GitHub Profile Summary Cards
+
+on:
+  schedule:
+    - cron: "0 15 * * *"   # 매일 한국 시간 자정에 통계 새로 만들기
+  workflow_dispatch:        # Actions 탭에서 수동으로 돌릴 수 있게
+  push:
+    paths:
+      - .github/workflows/profile-summary-cards.yml
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: vn7n24fzkq/github-profile-summary-cards@release
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          USERNAME: ${{ github.repository_owner }}
