@@ -35,8 +35,8 @@
 
 | 저장소 | 설명 |
 |---|---|
-| [python-basics](https://github.com/bossdavid0419-mjk/python-basics) | 파이썬 기초 복습 기록 (Day 1~16) · 미니 프로젝트: 할 일 관리 프로그램 |
-| [cpp-basics](https://github.com/bossdavid0419-mjk/cpp-basics) | C++ 기초 복습 기록 (Day 18~19) · 자율주행·ROS 2 개발 준비 |
+| [python-basics](https://github.com/bossdavid0419-mjk/python-basics) | 파이썬 기초 복습 기록 (Day 1~17) · 미니 프로젝트: 할 일 관리 프로그램 |
+| [cpp-basics](https://github.com/bossdavid0419-mjk/cpp-basics) | C++ 기초 복습 기록 (Day 18~22) · 자율주행·ROS 2 개발 준비 |
 | _(다음 프로젝트 자리)_ | 로컬 RAG 앱 (예정) |
 
 ## 📊 GitHub Stats
